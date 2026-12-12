@@ -1,5 +1,3 @@
-#Office furniture sales
-
 # E-Commerce Business Performance Analysis
 
 This project analyzes e-commerce order performance, customer demographics, sales trends, and order cancellations using a 12-month sample dataset.
