@@ -1,4 +1,4 @@
-# office-furniture-sales-powerbi
+#Office furniture sales
 
 # E-Commerce Business Performance Analysis
 
