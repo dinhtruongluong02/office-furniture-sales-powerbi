@@ -54,31 +54,22 @@ dimension to fact table.
 ```dax
 // Revenue of completed orders only
 M_revenue = 
-CALCULATE(
-    SUMX(orders, orders[quantity] * RELATED('product'[unit price])),
-    orders[order status] = "Completed"
-)
+CALCULATE(SUMX(orders, orders[quantity] * RELATED('product'[unit price])),orders[order status] = "Completed")
 
 // Order completion rate
 Complete rate = 
-DIVIDE(
-    CALCULATE(COUNTROWS(orders), orders[order status] = "Completed"), 
-    COUNTROWS(orders)
-)
+DIVIDE(CALCULATE(COUNTROWS(orders), orders[order status] = "Completed"), 
+       COUNTROWS(orders))
 
 // Average orders per customer
 Orders per Customer = 
-DIVIDE(
-    COUNTROWS(orders), 
-    DISTINCTCOUNT(orders[customer id])
-)
+DIVIDE(COUNTROWS(orders), 
+       DISTINCTCOUNT(orders[customer id]))
 
 // Revenue per completed customer
 Revenue per Customer = 
-DIVIDE(
-    [M_revenue],
-    CALCULATE(DISTINCTCOUNT(orders[customer id]), orders[order status] = "Completed")
-)
+DIVIDE([M_revenue],
+    CALCULATE(DISTINCTCOUNT(orders[customer id]), orders[order status] = "Completed"))
 
 // Percentage of repeat customers
 Repeat Customer Rate = 
@@ -94,8 +85,7 @@ SWITCH(TRUE(),
     customer[age] <= 45, "36-45",
     customer[age] <= 55, "46-55",
     customer[age] <= 65, "56-65",
-    "66-80"
-),
+    "66-80"),
 ```
 ---
 
