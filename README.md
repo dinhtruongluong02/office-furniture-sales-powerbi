@@ -105,7 +105,31 @@ SWITCH(TRUE(),
 
 <img width="1246" height="714" alt="Screenshot 2026-10-29 at 15 21 59" src="https://github.com/user-attachments/assets/98958c99-e433-4663-88ee-09d39cb420ff" />
 
+---
 
+## 7. Key insights
 
+### Key Insights
 
+#### 1. Business Performance
+* **High Cancellation Rate Erodes Revenue:** Out of **9,999 total orders**, only **6,704 (67.05%)** were completed (generating **16.54M** in revenue), while **3,295 orders (32.95%)** were cancelled—representing a significant loss in potential revenue.
+* **Office Chairs Dominate Product Revenue:** **Office Chair** is the clear top-selling category at **7.9M** ( approximately 48% of total revenue), followed by **Office Desk (4.9M)**, **Storage Cabinet (2.8M)**, and **Bookshelf (0.9M)**.
+* **Steady Monthly Performance & Low Ratings:** After ramping up in October 2023 (**911 orders**), monthly order volume and revenue remained stable through August 2024 (with lower figures in Sep 2023 and Sep 2024 reflecting partial months). However, the **average rating of 3.19/5** indicates notable room for improvement in product quality or fulfillment experience.
+* **Balanced Shipping Distribution:** Orders are distributed evenly across **Overnight**, **Express**, and **Standard** shipping methods, suggesting no single fulfillment tier overwhelmingly dominates customer preference.
+
+#### 2. Customer Analysis
+* **Strong Repeat Customer Base:** **44.5%** of unique customers (**6,128** total) placed **2 or more orders**, with an average of **1.63 orders per customer** and **3,467** in revenue per customer (completed orders only).
+* **Balanced Gender Split:** Revenue is nearly evenly split between **Male (8.48M / 51.24%)** and **Female (8.07M / 48.76%)** customers.
+* **Age Alone Doesn't Drive High-Value Spending:** Although the **66–80 age group** generates the highest total revenue (led by **1.95M** in Office Chairs), this is primarily because it spans a **15-year bracket** compared to **10-year brackets** for the other groups. Spending per customer is similar across all ages, and **Office Chair** consistently leads every age group.
+
+### Recommendations
+
+1. **Investigate and Reduce the 32.95% Cancellation Rate**
+   - Analyze cancelled orders by product type, payment method, and shipping type to pinpoint root causes (e.g., stockouts, long delivery times, or checkout friction). Even recovering a small fraction of cancelled orders would substantially lift completed revenue without extra marketing spend.
+2. **Improve Customer Satisfaction (3.19/5 Avg. Rating)**
+   - Audit low-rated orders—especially for **Office Chairs** and **Office Desks**, which drive **77%+** of total revenue—to identify defects, assembly issues, or shipping delays affecting customer experience.
+3. **Leverage Cross-Selling & Bundling Around Office Chairs**
+   - Since **Office Chair** leads across every age group, create targeted product bundles (e.g., *Office Chair + Office Desk* or *Storage Cabinet*) and upsell lower-performing categories like **Bookshelf (0.9M)** to increase Average Order Value (AOV).
+4. **Capitalize on the 44.5% Repeat Customer Rate**
+   - Launch a loyalty program or post-purchase email sequence tailored to existing buyers to maintain retention and convert one-time shoppers into repeat customers, rather than segmenting campaigns purely by age group.
 
