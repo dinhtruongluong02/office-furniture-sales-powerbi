@@ -1,4 +1,4 @@
-# E-Commerce Business Performance Analysis
+# Office Furniture Sales Dashboard
 
 This project analyzes e-commerce order performance, customer demographics, sales trends, and order cancellations using a 12-month sample dataset.
 
@@ -90,7 +90,7 @@ SWITCH(TRUE(),
 
 ## 6. Data Visualization 
 
-<img width="1250" height="727" alt="Screenshot 2026-10-29 at 15 08 12" src="https://github.com/user-attachments/assets/72e66591-e6c7-4711-ae8d-c1b55457351e" />
+<img width="896" height="506" alt="Scherm­afbeelding 2026-12-20 om 22 18 52" src="https://github.com/user-attachments/assets/590d8bce-2ee8-44c9-85aa-cda9354eb9af" />
 
 <img width="1246" height="714" alt="Screenshot 2026-10-29 at 15 21 59" src="https://github.com/user-attachments/assets/98958c99-e433-4663-88ee-09d39cb420ff" />
 
