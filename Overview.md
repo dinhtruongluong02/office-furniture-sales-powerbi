@@ -12,7 +12,6 @@ This analysis answers three primary business questions:
 
 1. **How is the business performing?** (Orders, revenue, completion rates, and monthly trends)
 2. **Who are the customers and what do they buy?** (Demographics, purchasing behavior, and product preferences)
-3. **Where is revenue lost to cancelled orders?** (Cancellation rates across payment methods, shipping types, and categories)
 
 ---
 
@@ -33,7 +32,7 @@ The analysis is based on five relational CSV tables covering the period from Sep
 ## 3. Data Cleaning
 
 - Standardized inconsistent order status labels (such as misspelled "Completed" and "Cancelled" variations) into two definitive values.
-- Split the combined `quantity:cost` column into separate numeric `quantity` and `cost` columns.
+- Split the combined `quantity:cost` column into separate numeric `quantity` and `cost` columns. The cost field is not used: it is only about 3.5% of the order value and is not documented, so revenue is calculated as quantity x unit price.
 - Verified foreign key integrity across all tables: every order record successfully maps to a valid customer, product, payment, and shipping record.
 
 ---
@@ -85,7 +84,7 @@ SWITCH(TRUE(),
     customer[age] <= 45, "36-45",
     customer[age] <= 55, "46-55",
     customer[age] <= 65, "56-65",
-    "66-80"),
+    "66-80")
 ```
 ---
 
@@ -110,7 +109,7 @@ SWITCH(TRUE(),
 #### 2. Customer Analysis
 * **Strong Repeat Customer Base:** **44.5%** of unique customers (**6,128** total) placed **2 or more orders**, with an average of **1.63 orders per customer** and **3,467** in revenue per customer (completed orders only).
 * **Balanced Gender Split:** Revenue is nearly evenly split between **Male (8.48M / 51.24%)** and **Female (8.07M / 48.76%)** customers.
-* **Age Alone Doesn't Drive High-Value Spending:** Although the **66–80 age group** generates the highest total revenue (led by **1.95M** in Office Chairs), this is primarily because it spans a **15-year bracket** compared to **10-year brackets** for the other groups. Spending per customer is similar across all ages, and **Office Chair** consistently leads every age group.
+* **Age Alone Doesn't Drive High-Value Spending:** Although the **66–80 age group** generates the highest total revenue (led by **1.95M** in Office Chairs), this is primarily because it spans a **15-year bracket** compared to **8- to 10-year brackets for the other groups** for the other groups. Spending per customer is similar across all ages, and **Office Chair** consistently leads every age group.
 
 ### Recommendations
 
